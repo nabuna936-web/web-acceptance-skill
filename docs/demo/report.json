@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "mode": "offline",
+  "pages": [
+    {
+      "url": "shop.html",
+      "status": null,
+      "title": "合成商店原型",
+      "findings": [
+        {
+          "severity": "review",
+          "line": 7,
+          "message": "Image missing alt attribute. Decorative images can use alt=\"\"."
+        },
+        {
+          "severity": "review",
+          "line": 0,
+          "message": "Missing html lang attribute."
+        },
+        {
+          "severity": "review",
+          "line": 0,
+          "message": "No viewport declaration. Check mobile layout in a real browser."
+        },
+        {
+          "severity": "review",
+          "line": 10,
+          "message": "Form control has no detected label. Browser verification needed."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Offline HTML only. Links and business flows were not requested or executed."
+  ]
+}
